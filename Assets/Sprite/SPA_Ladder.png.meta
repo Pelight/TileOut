@@ -129,20 +129,24 @@ TextureImporter:
       name: SPA_Ladder_0
       rect:
         serializedVersion: 2
-        x: 4
+        x: 5
         y: 0
-        width: 24
+        width: 22
         height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
-      physicsShape: []
-      tessellationDetail: -1
+      physicsShape:
+      - - {x: -9, y: -16}
+        - {x: 9, y: -16}
+        - {x: 9, y: 16}
+        - {x: -9, y: 16}
+      tessellationDetail: 0
       bones: []
-      spriteID: e63d60aec7a3ea490800000000000000
-      internalID: -7733179201971891346
+      spriteID: bf6808e94d8d74d49a245c57877f1454
+      internalID: -25759882
       vertices: []
       indices: 
       edges: []
@@ -151,7 +155,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ba55ca06ea858e84d9ec1956b8bd5920
     internalID: 0
     vertices: []
     indices: 
@@ -159,9 +163,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      - key: SpriteEditor.SliceOnImport
+        value: False
     nameFileIdTable:
-      SPA_Ladder_0: -7733179201971891346
+      SPA_Ladder_0: -25759882
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

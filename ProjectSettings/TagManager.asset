@@ -8,12 +8,12 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - Platforms
+  - Ground
   - Water
   - UI
   - Background Tiles
   - Player
-  - 
+  - Climbing
   - 
   - 
   - 
@@ -49,6 +49,9 @@ TagManager:
     locked: 0
   - name: Platforms
     uniqueID: 2644889783
+    locked: 0
+  - name: Climbing
+    uniqueID: 626222709
     locked: 0
   - name: Player
     uniqueID: 3491008343
