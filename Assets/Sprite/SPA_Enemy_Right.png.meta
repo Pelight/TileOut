@@ -144,10 +144,10 @@ TextureImporter:
       name: SPA_Enemy_Right_0
       rect:
         serializedVersion: 2
-        x: 11
-        y: 4
+        x: 12
+        y: 7
         width: 32
-        height: 32
+        height: 29
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -166,10 +166,10 @@ TextureImporter:
       name: SPA_Enemy_Right_1
       rect:
         serializedVersion: 2
-        x: 49
-        y: 4
+        x: 50
+        y: 7
         width: 32
-        height: 32
+        height: 29
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -188,10 +188,10 @@ TextureImporter:
       name: SPA_Enemy_Right_2
       rect:
         serializedVersion: 2
-        x: 87
-        y: 4
+        x: 88
+        y: 7
         width: 32
-        height: 32
+        height: 29
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -210,10 +210,10 @@ TextureImporter:
       name: SPA_Enemy_Right_3
       rect:
         serializedVersion: 2
-        x: 125
-        y: 4
+        x: 126
+        y: 7
         width: 32
-        height: 32
+        height: 29
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -232,10 +232,10 @@ TextureImporter:
       name: SPA_Enemy_Right_4
       rect:
         serializedVersion: 2
-        x: 163
-        y: 4
+        x: 164
+        y: 7
         width: 32
-        height: 32
+        height: 29
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -254,10 +254,10 @@ TextureImporter:
       name: SPA_Enemy_Right_5
       rect:
         serializedVersion: 2
-        x: 201
-        y: 4
+        x: 202
+        y: 7
         width: 32
-        height: 32
+        height: 29
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -286,7 +286,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":11.0,"y":4.0},"gridSpritePadding":{"x":6.0,"y":6.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":12.0,"y":4.0},"gridSpritePadding":{"x":6.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       SPA_Enemy_Right_0: -570807933488141205
       SPA_Enemy_Right_1: -7165589731514352205
